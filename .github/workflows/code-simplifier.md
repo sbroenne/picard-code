@@ -22,6 +22,7 @@ steps:
   - name: Install development dependencies
     run: npm ci --no-audit --no-fund
 
+model-routing: false
 tracker-id: code-simplifier
 
 imports:
